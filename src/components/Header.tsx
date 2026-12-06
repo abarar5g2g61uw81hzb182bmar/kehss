@@ -19,41 +19,36 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 glass-strong">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
-        <div className="flex items-center justify-between h-16 sm:h-[68px]">
-          <Link href="/" className="flex items-center gap-2.5 group">
-            <div className="w-9 h-9 rounded-xl bg-brand/90 flex items-center justify-center font-bold text-sm shadow-glow">
-              K
+        <div className="flex items-center justify-between h-16">
+          <Link href="/" className="flex items-center gap-2.5">
+            <div className="w-8 h-8 rounded-lg bg-brand flex items-center justify-center">
+              <span className="font-display text-sm leading-none">K</span>
             </div>
-            <div>
-              <div className="font-semibold text-[15px] leading-tight tracking-tight">KEHSS</div>
-              <div className="text-[10px] text-white/40 leading-none">Kendrapara</div>
-            </div>
+            <span className="font-display text-lg tracking-tight">KEHSS</span>
           </Link>
 
-          <nav className="hidden lg:flex items-center gap-0.5">
+          <nav className="hidden lg:flex items-center gap-1">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
-                className="px-3.5 py-2 text-[13px] font-medium text-white/60 hover:text-white transition-colors rounded-lg hover:bg-white/[0.06]"
+                className="px-3 py-2 text-[13px] font-medium text-white/50 hover:text-white transition-colors rounded-lg hover:bg-white/[0.05]"
               >
                 {link.label}
               </Link>
             ))}
           </nav>
 
-          <div className="hidden lg:block">
-            <Link
-              href="/admissions"
-              className="px-4 py-2 text-[13px] font-semibold bg-brand hover:bg-brand-light rounded-full transition-colors"
-            >
-              Admissions
-            </Link>
-          </div>
+          <Link
+            href="/admissions"
+            className="hidden lg:inline-flex px-4 py-2 text-[13px] font-semibold bg-brand hover:bg-brand-light rounded-full transition-colors"
+          >
+            Admissions
+          </Link>
 
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="lg:hidden p-2 rounded-lg text-white/80 hover:bg-white/10 transition-colors"
+            className="lg:hidden p-2 rounded-lg text-white/70 hover:bg-white/10"
             aria-label="Menu"
           >
             {isOpen ? <X size={22} /> : <Menu size={22} />}
@@ -68,18 +63,11 @@ export function Header() {
                   key={link.href}
                   href={link.href}
                   onClick={() => setIsOpen(false)}
-                  className="px-4 py-3 text-[15px] font-medium text-white/70 hover:text-white hover:bg-white/[0.06] rounded-lg transition-colors"
+                  className="px-4 py-3 text-[15px] font-medium text-white/60 hover:text-white hover:bg-white/[0.05] rounded-lg"
                 >
                   {link.label}
                 </Link>
               ))}
-              <Link
-                href="/admissions"
-                onClick={() => setIsOpen(false)}
-                className="mt-2 mx-2 text-center py-3 text-sm font-semibold bg-brand rounded-xl"
-              >
-                Admissions 2026-27
-              </Link>
             </div>
           </nav>
         )}
