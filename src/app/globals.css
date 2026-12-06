@@ -6,8 +6,13 @@
   html {
     scroll-behavior: smooth;
   }
+
   body {
-    @apply bg-ivory text-charcoal antialiased;
+    @apply bg-[#f7f5f0] text-[#1a1a1a] antialiased;
+  }
+
+  ::selection {
+    @apply bg-[#A51C30]/20 text-[#A51C30];
   }
 }
 
