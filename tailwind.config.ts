@@ -10,21 +10,29 @@ const config: Config = {
     extend: {
       colors: {
         brand: {
-          DEFAULT: "#C41E3A",
-          dark: "#9B1830",
-          light: "#E8354F",
-          soft: "#FFF0F2",
-          muted: "#FCE8EB",
+          DEFAULT: "#E8354F",
+          dark: "#C41E3A",
+          light: "#FF5A6E",
+          soft: "#E8354F",
         },
-        charcoal: "#1A1A1A",
+        charcoal: "#0c0c0f",
       },
       fontFamily: {
         sans: ["Inter", "system-ui", "-apple-system", "sans-serif"],
-        serif: ["Georgia", "Cambria", "Times New Roman", "serif"],
       },
       boxShadow: {
-        soft: "0 4px 24px -4px rgba(196, 30, 58, 0.12)",
-        card: "0 8px 30px -8px rgba(0,0,0,0.08)",
+        glass: "0 8px 32px rgba(0,0,0,0.35)",
+        glow: "0 0 40px rgba(232, 53, 79, 0.25)",
+      },
+      animation: {
+        float: "float 6s ease-in-out infinite",
+        "float-slow": "float 9s ease-in-out infinite",
+      },
+      keyframes: {
+        float: {
+          "0%, 100%": { transform: "translateY(0px)" },
+          "50%": { transform: "translateY(-12px)" },
+        },
       },
     },
   },
