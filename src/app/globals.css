@@ -7,21 +7,24 @@
     scroll-behavior: smooth;
   }
   body {
-    @apply bg-[#0c0c0f] text-white antialiased;
+    @apply bg-[#08080a] text-white antialiased;
   }
   ::selection {
-    @apply bg-brand/30 text-white;
+    @apply bg-[#E8354F]/35 text-white;
   }
 }
 
 @layer utilities {
   .glass {
-    @apply bg-white/[0.06] backdrop-blur-2xl border border-white/[0.08];
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid rgba(255, 255, 255, 0.07);
   }
   .glass-strong {
-    @apply bg-white/[0.1] backdrop-blur-3xl border border-white/[0.12];
-  }
-  .glass-card {
-    @apply bg-white/[0.05] backdrop-blur-xl border border-white/[0.07] shadow-[0_8px_32px_rgba(0,0,0,0.3)];
+    background: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(40px);
+    -webkit-backdrop-filter: blur(40px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
   }
 }
