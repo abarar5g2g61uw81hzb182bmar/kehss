@@ -1,40 +1,34 @@
 import Link from "next/link";
-import { Facebook, Instagram, Linkedin, Youtube } from "lucide-react";
 
 export function Footer() {
   return (
-    <footer className="bg-brand text-white">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-12">
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 mb-8">
-          {/* Brand */}
+    <footer className="border-t border-white/[0.06] bg-black/40">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-14">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-10 mb-10">
           <div>
-            <div className="flex items-center gap-2.5 mb-3">
-              <div className="w-9 h-9 rounded-full bg-white/20 flex items-center justify-center">
-                <svg viewBox="0 0 24 24" className="w-4.5 h-4.5 text-white" fill="currentColor">
-                  <path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3z" />
-                </svg>
+            <div className="flex items-center gap-2.5 mb-4">
+              <div className="w-8 h-8 rounded-lg bg-brand/90 flex items-center justify-center font-bold text-xs">
+                K
               </div>
-              <div>
-                <div className="font-bold text-base">KEHSS</div>
-                <div className="text-[11px] text-white/60">Est. 2001</div>
-              </div>
+              <span className="font-semibold text-sm">KEHSS</span>
             </div>
-            <p className="text-white/70 text-sm leading-relaxed">
-              Kendrapara Evening Higher Secondary School — Science (PCM + IT) &
+            <p className="text-white/40 text-[13px] leading-relaxed max-w-xs">
+              Kendrapara Evening Higher Secondary School — Science, Commerce &
               Arts under CHSE Odisha.
             </p>
           </div>
 
-          {/* Links */}
           <div>
-            <h3 className="font-semibold text-sm mb-3">Quick Links</h3>
-            <ul className="space-y-2 text-sm text-white/70">
+            <h3 className="text-[11px] uppercase tracking-[0.14em] text-white/30 font-semibold mb-4">
+              Navigate
+            </h3>
+            <ul className="space-y-2.5 text-[13px]">
               {["About", "Academics", "Admissions", "Facilities", "Contact"].map(
                 (label) => (
                   <li key={label}>
                     <Link
                       href={`/${label.toLowerCase()}`}
-                      className="hover:text-white transition-colors"
+                      className="text-white/45 hover:text-white transition-colors"
                     >
                       {label}
                     </Link>
@@ -44,10 +38,11 @@ export function Footer() {
             </ul>
           </div>
 
-          {/* Contact */}
           <div>
-            <h3 className="font-semibold text-sm mb-3">Contact</h3>
-            <ul className="space-y-2 text-sm text-white/70 leading-relaxed">
+            <h3 className="text-[11px] uppercase tracking-[0.14em] text-white/30 font-semibold mb-4">
+              Contact
+            </h3>
+            <ul className="space-y-2 text-[13px] text-white/45 leading-relaxed">
               <li>
                 Kajala, Ward No. 05
                 <br />
@@ -55,28 +50,14 @@ export function Footer() {
                 <br />
                 Odisha – 754211
               </li>
-              <li>06727-233306</li>
+              <li className="pt-1">06727-233306</li>
             </ul>
           </div>
         </div>
 
-        {/* Social + copyright */}
-        <div className="border-t border-white/15 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <div className="flex items-center gap-3">
-            {[Facebook, Instagram, Linkedin, Youtube].map((Icon, i) => (
-              <a
-                key={i}
-                href="#"
-                className="w-9 h-9 rounded-full bg-white/15 hover:bg-white/25 flex items-center justify-center transition-colors"
-                aria-label="Social link"
-              >
-                <Icon size={16} />
-              </a>
-            ))}
-          </div>
-          <p className="text-xs text-white/50">
-            © {new Date().getFullYear()} KEHSS. All rights reserved.
-          </p>
+        <div className="border-t border-white/[0.06] pt-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-[12px] text-white/25">
+          <span>© {new Date().getFullYear()} KEHSS</span>
+          <span>UDISE 21101002188</span>
         </div>
       </div>
     </footer>
