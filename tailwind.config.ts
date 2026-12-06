@@ -12,27 +12,15 @@ const config: Config = {
         brand: {
           DEFAULT: "#E8354F",
           dark: "#C41E3A",
-          light: "#FF5A6E",
-          soft: "#E8354F",
+          light: "#FF4D63",
         },
-        charcoal: "#0c0c0f",
       },
       fontFamily: {
-        sans: ["Inter", "system-ui", "-apple-system", "sans-serif"],
+        sans: ["var(--font-inter)", "system-ui", "sans-serif"],
+        display: ["var(--font-display)", "Georgia", "serif"],
       },
-      boxShadow: {
-        glass: "0 8px 32px rgba(0,0,0,0.35)",
-        glow: "0 0 40px rgba(232, 53, 79, 0.25)",
-      },
-      animation: {
-        float: "float 6s ease-in-out infinite",
-        "float-slow": "float 9s ease-in-out infinite",
-      },
-      keyframes: {
-        float: {
-          "0%, 100%": { transform: "translateY(0px)" },
-          "50%": { transform: "translateY(-12px)" },
-        },
+      letterSpacing: {
+        tightest: "-0.04em",
       },
     },
   },
