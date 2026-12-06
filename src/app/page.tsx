@@ -1,226 +1,223 @@
 import Link from "next/link";
-import { ArrowRight, BookOpen, Users, Award, MapPin, ChevronRight } from "lucide-react";
+import {
+  ArrowRight,
+  GraduationCap,
+  Users,
+  Trophy,
+  Calendar,
+} from "lucide-react";
 
 export default function HomePage() {
   return (
     <>
       {/* Hero */}
-      <section className="relative bg-charcoal text-white overflow-hidden">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-crimson/20 via-transparent to-transparent" />
-        <div className="absolute inset-0 opacity-[0.03]" style={{ backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")` }} />
+      <section className="relative overflow-hidden bg-gradient-to-br from-brand-soft via-white to-brand-muted">
+        {/* Decorative blobs */}
+        <div className="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-brand/10 blur-3xl" />
+        <div className="absolute bottom-0 left-0 w-56 h-56 rounded-full bg-brand/5 blur-2xl" />
 
-        <div className="relative max-w-6xl mx-auto px-5 sm:px-8 pt-20 pb-24 md:pt-28 md:pb-32">
-          <div className="max-w-2xl">
-            <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-white/10 bg-white/5 text-[12px] font-medium tracking-wide text-white/80 mb-8">
-              <span className="w-1.5 h-1.5 rounded-full bg-crimson-light" />
-              Government Aided · CHSE Odisha · Est. 2001
-            </div>
+        <div className="relative max-w-6xl mx-auto px-4 sm:px-6 pt-10 pb-14 sm:pt-14 sm:pb-20">
+          <div className="flex flex-col lg:flex-row items-center gap-10 lg:gap-12">
+            {/* Text */}
+            <div className="flex-1 text-center lg:text-left order-2 lg:order-1">
+              <h1 className="text-4xl sm:text-5xl lg:text-[3.25rem] font-bold leading-[1.15] tracking-tight text-charcoal mb-4">
+                Build Your{" "}
+                <span className="text-brand">Bright Future</span>
+              </h1>
 
-            <h1 className="font-serif text-[2.75rem] sm:text-5xl md:text-[3.5rem] font-bold leading-[1.1] tracking-tight mb-6">
-              Kendrapara Evening
-              <br />
-              <span className="text-crimson-light">Higher Secondary School</span>
-            </h1>
+              <p className="text-brand font-semibold text-base sm:text-lg mb-3 tracking-wide">
+                Learn · Grow · Excel
+              </p>
 
-            <p className="text-lg md:text-xl text-white/60 leading-relaxed mb-10 max-w-xl font-light">
-              Quality education in Science (PCM + IT) and Arts.
-              Building futures in the heart of Kendrapara.
-            </p>
+              <p className="text-gray-600 text-[15px] sm:text-base leading-relaxed mb-8 max-w-md mx-auto lg:mx-0">
+                Quality education in Science (PCM + IT) and Arts streams under
+                CHSE Odisha. A supportive community at Kendrapara Evening Higher
+                Secondary School.
+              </p>
 
-            <div className="flex flex-wrap gap-3">
               <Link
-                href="/admissions"
-                className="inline-flex items-center gap-2 px-6 py-3.5 bg-crimson hover:bg-crimson-dark text-white text-[14px] font-semibold rounded-full transition-all duration-200 shadow-lg shadow-crimson/25"
+                href="/about"
+                className="inline-flex items-center gap-2 px-6 py-3.5 bg-brand hover:bg-brand-dark text-white font-semibold text-[14px] rounded-full transition-colors shadow-soft"
               >
-                Admissions 2026-27
+                Explore Our School
                 <ArrowRight size={16} strokeWidth={2.5} />
               </Link>
-              <Link
-                href="/academics"
-                className="inline-flex items-center gap-2 px-6 py-3.5 bg-white/5 hover:bg-white/10 text-white text-[14px] font-medium rounded-full transition-all duration-200 border border-white/10"
-              >
-                Explore Academics
-              </Link>
+            </div>
+
+            {/* Circular image frame */}
+            <div className="flex-1 order-1 lg:order-2 flex justify-center">
+              <div className="relative w-64 h-64 sm:w-72 sm:h-72 lg:w-80 lg:h-80">
+                {/* Red accent curve */}
+                <div className="absolute -inset-3 rounded-full border-[6px] border-brand/20" />
+                <div className="absolute -right-1 top-8 bottom-8 w-3 bg-brand rounded-full" />
+                <div className="absolute inset-0 rounded-full overflow-hidden bg-gradient-to-br from-brand/20 to-brand/5 border-4 border-white shadow-card flex items-center justify-center">
+                  <div className="text-center p-6">
+                    <GraduationCap className="mx-auto text-brand mb-3" size={48} strokeWidth={1.5} />
+                    <p className="font-bold text-charcoal text-lg">KEHSS</p>
+                    <p className="text-sm text-gray-500 mt-1">Est. 2001</p>
+                    <p className="text-xs text-brand font-medium mt-2">CHSE Odisha</p>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
-        </div>
-      </section>
 
-      {/* Stats bar */}
-      <section className="bg-white border-b border-stone-200">
-        <div className="max-w-6xl mx-auto px-5 sm:px-8">
-          <div className="grid grid-cols-2 md:grid-cols-4 divide-x divide-stone-100">
+          {/* Feature icons */}
+          <div className="mt-14 sm:mt-16 grid grid-cols-3 gap-4 sm:gap-8 max-w-lg mx-auto lg:max-w-none lg:mx-0">
             {[
-              { value: "2001", label: "Established" },
-              { value: "550+", label: "Students" },
-              { value: "11–12", label: "Classes" },
-              { value: "CHSE", label: "Affiliated" },
-            ].map((stat) => (
-              <div key={stat.label} className="py-8 md:py-10 text-center">
-                <div className="font-serif text-3xl md:text-4xl font-bold text-charcoal tracking-tight">
-                  {stat.value}
+              { icon: GraduationCap, label: "Academic Excellence" },
+              { icon: Users, label: "Supportive Community" },
+              { icon: Trophy, label: "Holistic Development" },
+            ].map((item) => (
+              <div key={item.label} className="text-center">
+                <div className="w-12 h-12 sm:w-14 sm:h-14 mx-auto rounded-full bg-brand/10 flex items-center justify-center mb-2.5">
+                  <item.icon className="text-brand" size={22} strokeWidth={1.75} />
                 </div>
-                <div className="text-[12px] uppercase tracking-[0.12em] text-stone-400 mt-1.5 font-medium">
-                  {stat.label}
-                </div>
+                <p className="text-[11px] sm:text-[13px] font-semibold text-charcoal leading-tight">
+                  {item.label}
+                </p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Streams */}
-      <section className="py-20 md:py-28 bg-ivory">
-        <div className="max-w-6xl mx-auto px-5 sm:px-8">
-          <div className="text-center mb-14">
-            <p className="text-[12px] uppercase tracking-[0.16em] text-crimson font-semibold mb-3">
-              Academic Programs
-            </p>
-            <h2 className="font-serif text-3xl md:text-4xl font-bold text-charcoal tracking-tight">
-              Choose Your Path
-            </h2>
-            <p className="text-stone-500 mt-4 max-w-lg mx-auto leading-relaxed">
-              Two focused streams under the Council of Higher Secondary Education, Odisha.
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
-            {/* Science */}
-            <div className="group bg-white rounded-2xl p-8 md:p-9 border border-stone-200 hover:border-crimson/30 hover:shadow-elevated transition-all duration-300">
-              <div className="w-11 h-11 rounded-xl bg-crimson/8 flex items-center justify-center mb-6 group-hover:bg-crimson/12 transition-colors">
-                <BookOpen className="text-crimson" size={20} strokeWidth={1.75} />
+      {/* About section */}
+      <section className="py-14 sm:py-20 bg-white">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6">
+          <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12">
+            {/* Image placeholder */}
+            <div className="w-full md:w-1/2">
+              <div className="rounded-2xl overflow-hidden shadow-card aspect-[4/3] bg-gradient-to-br from-gray-100 to-gray-50 flex items-center justify-center border border-gray-100">
+                <div className="text-center p-8">
+                  <div className="w-16 h-16 mx-auto rounded-2xl bg-brand/10 flex items-center justify-center mb-4">
+                    <svg viewBox="0 0 24 24" className="w-8 h-8 text-brand" fill="currentColor">
+                      <path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3z" />
+                    </svg>
+                  </div>
+                  <p className="font-semibold text-charcoal">Kajala Campus</p>
+                  <p className="text-sm text-gray-500 mt-1">Kendrapara, Odisha</p>
+                </div>
               </div>
-              <h3 className="font-serif text-2xl font-bold text-charcoal mb-2 tracking-tight">
-                Science
-              </h3>
-              <p className="text-stone-500 text-[14px] mb-5 leading-relaxed">
-                Physics · Chemistry · Mathematics + Information Technology
-              </p>
-              <ul className="space-y-2.5 text-[13.5px] text-stone-500 mb-7">
-                <li className="flex items-start gap-2">
-                  <span className="text-crimson mt-1">·</span>
-                  Strong foundation for Engineering & Technology
-                </li>
-                <li className="flex items-start gap-2">
-                  <span className="text-crimson mt-1">·</span>
-                  Modern IT component for digital skills
-                </li>
-                <li className="flex items-start gap-2">
-                  <span className="text-crimson mt-1">·</span>
-                  Practical laboratory exposure
-                </li>
-              </ul>
-              <Link
-                href="/academics"
-                className="inline-flex items-center gap-1.5 text-crimson text-[13.5px] font-semibold hover:gap-2.5 transition-all"
-              >
-                Learn more <ChevronRight size={15} strokeWidth={2.5} />
-              </Link>
             </div>
 
-            {/* Arts */}
-            <div className="group bg-white rounded-2xl p-8 md:p-9 border border-stone-200 hover:border-crimson/30 hover:shadow-elevated transition-all duration-300">
-              <div className="w-11 h-11 rounded-xl bg-crimson/8 flex items-center justify-center mb-6 group-hover:bg-crimson/12 transition-colors">
-                <Users className="text-crimson" size={20} strokeWidth={1.75} />
+            {/* Text */}
+            <div className="w-full md:w-1/2">
+              <div className="flex items-center gap-2 mb-3">
+                <div className="w-8 h-0.5 bg-brand rounded-full" />
+                <span className="text-brand font-semibold text-sm">About Our School</span>
               </div>
-              <h3 className="font-serif text-2xl font-bold text-charcoal mb-2 tracking-tight">
-                Arts
-              </h3>
-              <p className="text-stone-500 text-[14px] mb-5 leading-relaxed">
-                Humanities & Social Sciences under CHSE Odisha
+              <h2 className="text-2xl sm:text-3xl font-bold text-charcoal leading-tight mb-4">
+                Empowering Minds,
+                <br />
+                Enriching Lives
+              </h2>
+              <p className="text-gray-600 text-[15px] leading-relaxed mb-6">
+                Established in 2001, KEHSS is a government-aided institution
+                under CHSE Odisha. We provide quality Class 11 & 12 education
+                with a focus on Science (PCM + IT) and Arts streams, fostering
+                innovation and building a better tomorrow for our students.
               </p>
-              <ul className="space-y-2.5 text-[13.5px] text-stone-500 mb-7">
-                <li className="flex items-start gap-2">
-                  <span className="text-crimson mt-1">·</span>
-                  Critical thinking & communication skills
-                </li>
-                <li className="flex items-start gap-2">
-                  <span className="text-crimson mt-1">·</span>
-                  Pathway to Civil Services, Law, Journalism
-                </li>
-                <li className="flex items-start gap-2">
-                  <span className="text-crimson mt-1">·</span>
-                  Strong academic support system
-                </li>
-              </ul>
               <Link
-                href="/academics"
-                className="inline-flex items-center gap-1.5 text-crimson text-[13.5px] font-semibold hover:gap-2.5 transition-all"
+                href="/about"
+                className="inline-flex items-center gap-2 px-5 py-2.5 bg-brand hover:bg-brand-dark text-white font-semibold text-sm rounded-full transition-colors"
               >
-                Learn more <ChevronRight size={15} strokeWidth={2.5} />
+                Know More
+                <ArrowRight size={15} strokeWidth={2.5} />
               </Link>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Why KEHSS */}
-      <section className="py-20 md:py-28 bg-white">
-        <div className="max-w-6xl mx-auto px-5 sm:px-8">
-          <div className="grid lg:grid-cols-2 gap-14 lg:gap-20 items-center">
-            <div>
-              <p className="text-[12px] uppercase tracking-[0.16em] text-crimson font-semibold mb-3">
-                Why KEHSS
-              </p>
-              <h2 className="font-serif text-3xl md:text-4xl font-bold text-charcoal tracking-tight mb-8">
-                An institution built
-                <br />on purpose
-              </h2>
-
-              <div className="space-y-6">
-                {[
-                  {
-                    icon: Award,
-                    title: "Government Aided",
-                    desc: "Fully aided by the School & Mass Education Department, Government of Odisha.",
-                  },
-                  {
-                    icon: BookOpen,
-                    title: "CHSE Affiliated",
-                    desc: "Recognized by the Council of Higher Secondary Education, Odisha for Class 11 & 12.",
-                  },
-                  {
-                    icon: MapPin,
-                    title: "Prime Location",
-                    desc: "Situated at Kajala, College Colony — easily accessible in Kendrapara town.",
-                  },
-                ].map((item) => (
-                  <div key={item.title} className="flex gap-4">
-                    <div className="w-10 h-10 rounded-lg bg-stone-100 flex items-center justify-center shrink-0">
-                      <item.icon className="text-crimson" size={18} strokeWidth={1.75} />
-                    </div>
-                    <div>
-                      <h4 className="font-semibold text-[15px] text-charcoal mb-0.5">
-                        {item.title}
-                      </h4>
-                      <p className="text-stone-500 text-[13.5px] leading-relaxed">
-                        {item.desc}
-                      </p>
-                    </div>
-                  </div>
-                ))}
+      {/* Programs */}
+      <section className="py-14 sm:py-20 bg-gradient-to-b from-brand-soft/50 to-white">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6">
+          <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12">
+            {/* Text */}
+            <div className="w-full md:w-1/2 order-2 md:order-1">
+              <div className="flex items-center gap-2 mb-3">
+                <div className="w-8 h-0.5 bg-brand rounded-full" />
+                <span className="text-brand font-semibold text-sm">Our Programs</span>
               </div>
+              <h2 className="text-2xl sm:text-3xl font-bold text-charcoal leading-tight mb-4">
+                Streams for a
+                <br />
+                Successful Career
+              </h2>
+              <p className="text-gray-600 text-[15px] leading-relaxed mb-6">
+                Choose from Science (Physics, Chemistry, Mathematics +
+                Information Technology) or Arts streams — designed to help you
+                achieve your goals under CHSE Odisha curriculum.
+              </p>
+              <Link
+                href="/academics"
+                className="inline-flex items-center gap-2 px-5 py-2.5 bg-brand hover:bg-brand-dark text-white font-semibold text-sm rounded-full transition-colors"
+              >
+                View All Streams
+                <ArrowRight size={15} strokeWidth={2.5} />
+              </Link>
             </div>
 
-            <div className="relative">
-              <div className="bg-gradient-to-br from-crimson to-crimson-dark rounded-2xl p-9 md:p-11 text-white shadow-elevated">
-                <p className="text-[12px] uppercase tracking-[0.14em] text-white/60 font-medium mb-4">
-                  Admissions Open
-                </p>
-                <h3 className="font-serif text-2xl md:text-3xl font-bold mb-4 tracking-tight">
-                  Ready to join us?
-                </h3>
-                <p className="text-white/75 leading-relaxed mb-8 text-[15px]">
-                  Admissions for the academic session are conducted through the
-                  SAMS Odisha portal. Stay updated with the latest notifications.
-                </p>
-                <Link
-                  href="/admissions"
-                  className="inline-flex items-center gap-2 px-5 py-3 bg-white text-crimson text-[14px] font-semibold rounded-full hover:bg-stone-50 transition-colors"
-                >
-                  Admission Guidelines
-                  <ArrowRight size={15} strokeWidth={2.5} />
-                </Link>
+            {/* Image placeholder */}
+            <div className="w-full md:w-1/2 order-1 md:order-2">
+              <div className="rounded-2xl overflow-hidden shadow-card aspect-[4/3] bg-gradient-to-br from-brand/15 to-brand/5 flex items-center justify-center border border-brand/10">
+                <div className="text-center p-8">
+                  <div className="flex justify-center gap-3 mb-4">
+                    <div className="w-12 h-12 rounded-full bg-brand/20 flex items-center justify-center">
+                      <GraduationCap className="text-brand" size={22} />
+                    </div>
+                    <div className="w-12 h-12 rounded-full bg-brand/20 flex items-center justify-center">
+                      <Trophy className="text-brand" size={22} />
+                    </div>
+                  </div>
+                  <p className="font-semibold text-charcoal">Science & Arts</p>
+                  <p className="text-sm text-gray-500 mt-1">Class 11 & 12 · CHSE</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* News / Admissions */}
+      <section className="py-14 sm:py-20 bg-white">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6">
+          <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12">
+            {/* Text */}
+            <div className="w-full md:w-1/2">
+              <div className="flex items-center gap-2 mb-3">
+                <Calendar className="text-brand" size={16} />
+                <span className="text-brand font-semibold text-sm">Admissions & Updates</span>
+              </div>
+              <h2 className="text-2xl sm:text-3xl font-bold text-charcoal leading-tight mb-4">
+                Stay Updated
+              </h2>
+              <p className="text-gray-600 text-[15px] leading-relaxed mb-6">
+                Admissions for the academic session are conducted through the
+                SAMS Odisha portal. Get the latest news, events and announcements
+                from KEHSS.
+              </p>
+              <Link
+                href="/admissions"
+                className="inline-flex items-center gap-2 px-5 py-2.5 bg-brand hover:bg-brand-dark text-white font-semibold text-sm rounded-full transition-colors"
+              >
+                View Admissions
+                <ArrowRight size={15} strokeWidth={2.5} />
+              </Link>
+            </div>
+
+            {/* Card */}
+            <div className="w-full md:w-1/2">
+              <div className="rounded-2xl overflow-hidden shadow-card aspect-[4/3] bg-gradient-to-br from-gray-50 to-white flex items-center justify-center border border-gray-100">
+                <div className="text-center p-8">
+                  <div className="w-16 h-16 mx-auto rounded-full bg-brand flex items-center justify-center mb-4 shadow-soft">
+                    <GraduationCap className="text-white" size={28} />
+                  </div>
+                  <p className="font-bold text-charcoal text-lg">Admissions 2026-27</p>
+                  <p className="text-sm text-gray-500 mt-1.5">via SAMS Odisha Portal</p>
+                  <p className="text-xs text-brand font-medium mt-3">Government Aided · UDISE 21101002188</p>
+                </div>
               </div>
             </div>
           </div>
