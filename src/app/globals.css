@@ -6,18 +6,10 @@
   html {
     scroll-behavior: smooth;
   }
-
   body {
-    @apply bg-[#f7f5f0] text-[#1a1a1a] antialiased;
+    @apply bg-white text-charcoal antialiased;
   }
-
   ::selection {
-    @apply bg-[#A51C30]/20 text-[#A51C30];
-  }
-}
-
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
+    @apply bg-brand/20 text-brand;
   }
 }
