@@ -17,62 +17,69 @@ export function Header() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm">
+    <header className="sticky top-0 z-50 glass-strong">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
-        <div className="flex items-center justify-between h-16 sm:h-[70px]">
-          {/* Logo */}
-          <Link href="/" className="flex items-center gap-2.5">
-            <div className="w-10 h-10 rounded-full bg-brand flex items-center justify-center">
-              <svg viewBox="0 0 24 24" className="w-5 h-5 text-white" fill="currentColor">
-                <path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z" />
-              </svg>
+        <div className="flex items-center justify-between h-16 sm:h-[68px]">
+          <Link href="/" className="flex items-center gap-2.5 group">
+            <div className="w-9 h-9 rounded-xl bg-brand/90 flex items-center justify-center font-bold text-sm shadow-glow">
+              K
             </div>
             <div>
-              <div className="font-bold text-[17px] sm:text-lg text-charcoal leading-tight">
-                KEHSS
-              </div>
-              <div className="text-[10px] sm:text-[11px] text-gray-500 leading-none">
-                Kendrapara Evening HSS
-              </div>
+              <div className="font-semibold text-[15px] leading-tight tracking-tight">KEHSS</div>
+              <div className="text-[10px] text-white/40 leading-none">Kendrapara</div>
             </div>
           </Link>
 
-          {/* Desktop Nav */}
-          <nav className="hidden lg:flex items-center gap-1">
+          <nav className="hidden lg:flex items-center gap-0.5">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
-                className="px-3.5 py-2 text-sm font-medium text-gray-700 hover:text-brand transition-colors rounded-lg hover:bg-brand/5"
+                className="px-3.5 py-2 text-[13px] font-medium text-white/60 hover:text-white transition-colors rounded-lg hover:bg-white/[0.06]"
               >
                 {link.label}
               </Link>
             ))}
           </nav>
 
-          {/* Mobile menu */}
+          <div className="hidden lg:block">
+            <Link
+              href="/admissions"
+              className="px-4 py-2 text-[13px] font-semibold bg-brand hover:bg-brand-light rounded-full transition-colors"
+            >
+              Admissions
+            </Link>
+          </div>
+
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="lg:hidden p-2 rounded-lg text-charcoal hover:bg-gray-100 transition-colors"
-            aria-label="Toggle menu"
+            className="lg:hidden p-2 rounded-lg text-white/80 hover:bg-white/10 transition-colors"
+            aria-label="Menu"
           >
-            {isOpen ? <X size={24} /> : <Menu size={24} />}
+            {isOpen ? <X size={22} /> : <Menu size={22} />}
           </button>
         </div>
 
         {isOpen && (
-          <nav className="lg:hidden pb-4 border-t border-gray-100">
+          <nav className="lg:hidden pb-4 border-t border-white/10">
             <div className="flex flex-col gap-0.5 pt-3">
               {navLinks.map((link) => (
                 <Link
                   key={link.href}
                   href={link.href}
                   onClick={() => setIsOpen(false)}
-                  className="px-4 py-3 text-base font-medium text-gray-700 hover:text-brand hover:bg-brand/5 rounded-lg transition-colors"
+                  className="px-4 py-3 text-[15px] font-medium text-white/70 hover:text-white hover:bg-white/[0.06] rounded-lg transition-colors"
                 >
                   {link.label}
                 </Link>
               ))}
+              <Link
+                href="/admissions"
+                onClick={() => setIsOpen(false)}
+                className="mt-2 mx-2 text-center py-3 text-sm font-semibold bg-brand rounded-xl"
+              >
+                Admissions 2026-27
+              </Link>
             </div>
           </nav>
         )}
