@@ -3,56 +3,52 @@ import Link from "next/link";
 export function Footer() {
   return (
     <footer className="bg-charcoal text-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
-          {/* About */}
-          <div>
-            <div className="flex items-center gap-3 mb-4">
-              <div className="w-10 h-10 rounded-full bg-crimson flex items-center justify-center font-serif font-bold text-lg">
+      <div className="max-w-6xl mx-auto px-5 sm:px-8 py-14 md:py-16">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-8">
+          {/* Brand */}
+          <div className="md:col-span-5">
+            <div className="flex items-center gap-3 mb-5">
+              <div className="w-9 h-9 rounded-full bg-crimson flex items-center justify-center font-serif font-bold text-base">
                 K
               </div>
               <div>
-                <div className="font-serif font-bold text-lg">KEHSS</div>
-                <div className="text-xs text-gray-400">Est. 2001</div>
+                <div className="font-serif font-bold text-[16px] tracking-tight">KEHSS</div>
+                <div className="text-[11px] text-white/40 tracking-wide">Est. 2001</div>
               </div>
             </div>
-            <p className="text-gray-400 text-sm leading-relaxed">
-              Kendrapara Evening Higher Secondary School — providing quality
-              education in Science (PCM + IT) and Arts streams under CHSE Odisha.
+            <p className="text-white/45 text-[13.5px] leading-relaxed max-w-sm">
+              Kendrapara Evening Higher Secondary School — quality education in
+              Science (PCM + IT) and Arts streams under CHSE Odisha.
             </p>
           </div>
 
-          {/* Quick Links */}
-          <div>
-            <h3 className="font-serif font-semibold text-lg mb-4">Quick Links</h3>
-            <ul className="space-y-2 text-sm">
-              <li>
-                <Link href="/about" className="text-gray-400 hover:text-white transition-colors">
-                  About Us
-                </Link>
-              </li>
-              <li>
-                <Link href="/academics" className="text-gray-400 hover:text-white transition-colors">
-                  Academics
-                </Link>
-              </li>
-              <li>
-                <Link href="/admissions" className="text-gray-400 hover:text-white transition-colors">
-                  Admissions
-                </Link>
-              </li>
-              <li>
-                <Link href="/contact" className="text-gray-400 hover:text-white transition-colors">
-                  Contact
-                </Link>
-              </li>
+          {/* Links */}
+          <div className="md:col-span-3">
+            <h3 className="text-[12px] uppercase tracking-[0.12em] text-white/40 font-semibold mb-4">
+              Navigate
+            </h3>
+            <ul className="space-y-2.5 text-[13.5px]">
+              {["About", "Academics", "Admissions", "Facilities", "Contact"].map(
+                (label) => (
+                  <li key={label}>
+                    <Link
+                      href={`/${label.toLowerCase()}`}
+                      className="text-white/55 hover:text-white transition-colors duration-200"
+                    >
+                      {label}
+                    </Link>
+                  </li>
+                )
+              )}
             </ul>
           </div>
 
-          {/* Contact Info */}
-          <div>
-            <h3 className="font-serif font-semibold text-lg mb-4">Contact</h3>
-            <ul className="space-y-3 text-sm text-gray-400">
+          {/* Contact */}
+          <div className="md:col-span-4">
+            <h3 className="text-[12px] uppercase tracking-[0.12em] text-white/40 font-semibold mb-4">
+              Contact
+            </h3>
+            <ul className="space-y-3 text-[13.5px] text-white/55 leading-relaxed">
               <li>
                 At Kajala, Ward No. 05
                 <br />
@@ -60,15 +56,15 @@ export function Footer() {
                 <br />
                 Odisha – 754211
               </li>
-              <li>Phone: 06727-233306</li>
-              <li>UDISE: 21101002188</li>
+              <li>06727-233306</li>
+              <li className="font-mono text-[12.5px] text-white/40">UDISE 21101002188</li>
             </ul>
           </div>
         </div>
 
-        <div className="border-t border-gray-800 mt-10 pt-6 text-center text-sm text-gray-500">
-          © {new Date().getFullYear()} Kendrapara Evening Higher Secondary School.
-          All rights reserved.
+        <div className="border-t border-white/8 mt-12 pt-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-[12.5px] text-white/30">
+          <span>© {new Date().getFullYear()} Kendrapara Evening Higher Secondary School</span>
+          <span>All rights reserved</span>
         </div>
       </div>
     </footer>
