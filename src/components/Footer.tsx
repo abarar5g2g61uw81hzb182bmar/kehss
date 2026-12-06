@@ -2,15 +2,15 @@ import Link from "next/link";
 
 export function Footer() {
   return (
-    <footer className="border-t border-white/[0.06] bg-black/40">
+    <footer className="bg-neutral-950 text-white">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-14">
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-10 mb-10">
           <div>
             <div className="flex items-center gap-2.5 mb-4">
-              <div className="w-8 h-8 rounded-lg bg-brand/90 flex items-center justify-center font-bold text-xs">
+              <div className="w-8 h-8 rounded-lg bg-brand flex items-center justify-center font-display text-sm">
                 K
               </div>
-              <span className="font-semibold text-sm">KEHSS</span>
+              <span className="font-display text-lg tracking-tight">KEHSS</span>
             </div>
             <p className="text-white/40 text-[13px] leading-relaxed max-w-xs">
               Kendrapara Evening Higher Secondary School — Science, Commerce &

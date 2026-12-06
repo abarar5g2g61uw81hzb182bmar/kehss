@@ -10,9 +10,9 @@ const config: Config = {
     extend: {
       colors: {
         brand: {
-          DEFAULT: "#E8354F",
-          dark: "#C41E3A",
-          light: "#FF4D63",
+          DEFAULT: "#DC2626",
+          dark: "#B91C1C",
+          light: "#EF4444",
         },
       },
       fontFamily: {
@@ -21,6 +21,11 @@ const config: Config = {
       },
       letterSpacing: {
         tightest: "-0.04em",
+      },
+      boxShadow: {
+        soft: "0 4px 24px -4px rgba(0,0,0,0.06)",
+        card: "0 8px 30px -8px rgba(0,0,0,0.08)",
+        lift: "0 20px 40px -12px rgba(0,0,0,0.12)",
       },
     },
   },
