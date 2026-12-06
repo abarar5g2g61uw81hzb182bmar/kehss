@@ -9,41 +9,22 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        crimson: {
-          DEFAULT: "#A51C30",
-          dark: "#8B1528",
-          light: "#C41E3A",
-          muted: "#A51C30",
+        brand: {
+          DEFAULT: "#C41E3A",
+          dark: "#9B1830",
+          light: "#E8354F",
+          soft: "#FFF0F2",
+          muted: "#FCE8EB",
         },
-        ivory: "#f7f5f0",
-        parchment: "#f0ebe3",
-        charcoal: "#141414",
-        ink: "#1c1c1c",
-        stone: {
-          50: "#faf9f7",
-          100: "#f3f0eb",
-          200: "#e8e3db",
-          300: "#d4cdc2",
-          400: "#b8aea0",
-          500: "#9a8f80",
-          600: "#7a6f62",
-          700: "#5c5349",
-          800: "#3d3832",
-          900: "#252220",
-        },
+        charcoal: "#1A1A1A",
       },
       fontFamily: {
-        serif: ["Georgia", "Cambria", "Times New Roman", "serif"],
         sans: ["Inter", "system-ui", "-apple-system", "sans-serif"],
-      },
-      letterSpacing: {
-        tighter: "-0.04em",
-        tight: "-0.02em",
+        serif: ["Georgia", "Cambria", "Times New Roman", "serif"],
       },
       boxShadow: {
-        soft: "0 2px 20px -4px rgba(0,0,0,0.06)",
-        card: "0 4px 24px -6px rgba(0,0,0,0.08)",
-        elevated: "0 12px 40px -12px rgba(0,0,0,0.12)",
+        soft: "0 4px 24px -4px rgba(196, 30, 58, 0.12)",
+        card: "0 8px 30px -8px rgba(0,0,0,0.08)",
       },
     },
   },
