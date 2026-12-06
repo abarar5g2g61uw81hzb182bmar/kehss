@@ -7,9 +7,21 @@
     scroll-behavior: smooth;
   }
   body {
-    @apply bg-white text-charcoal antialiased;
+    @apply bg-[#0c0c0f] text-white antialiased;
   }
   ::selection {
-    @apply bg-brand/20 text-brand;
+    @apply bg-brand/30 text-white;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/[0.06] backdrop-blur-2xl border border-white/[0.08];
+  }
+  .glass-strong {
+    @apply bg-white/[0.1] backdrop-blur-3xl border border-white/[0.12];
+  }
+  .glass-card {
+    @apply bg-white/[0.05] backdrop-blur-xl border border-white/[0.07] shadow-[0_8px_32px_rgba(0,0,0,0.3)];
   }
 }
