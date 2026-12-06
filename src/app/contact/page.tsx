@@ -1,100 +1,57 @@
 import { MapPin, Phone, Mail, Clock } from "lucide-react";
+import { FadeIn } from "@/components/FadeIn";
 
 export default function ContactPage() {
   return (
-    <div className="bg-ivory">
-      <section className="bg-charcoal text-white py-16 md:py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h1 className="font-serif text-4xl md:text-5xl font-bold mb-4">
-            Contact Us
-          </h1>
-          <p className="text-gray-300 text-lg max-w-2xl">
-            Get in touch with Kendrapara Evening Higher Secondary School.
-          </p>
+    <div>
+      <section className="pt-14 sm:pt-20 pb-10 bg-gradient-to-b from-red-50/60 to-white">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6">
+          <FadeIn>
+            <h1 className="font-display text-4xl sm:text-5xl tracking-tight text-neutral-900 mb-4">Contact</h1>
+            <p className="text-neutral-500 text-base sm:text-lg max-w-xl leading-relaxed">
+              Reach the school office for admissions and general queries.
+            </p>
+          </FadeIn>
         </div>
       </section>
 
-      <section className="py-16 md:py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid md:grid-cols-2 gap-10">
-            {/* Contact Info */}
-            <div className="space-y-6">
-              <div className="bg-white rounded-2xl border border-gray-100 p-6 md:p-8 space-y-6">
-                <div className="flex gap-4">
-                  <div className="w-11 h-11 rounded-xl bg-crimson/10 flex items-center justify-center shrink-0">
-                    <MapPin className="text-crimson" size={20} />
+      <section className="pb-16 sm:pb-24">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6">
+          <div className="grid md:grid-cols-2 gap-8">
+            <FadeIn>
+              <div className="space-y-4">
+                {[
+                  { icon: MapPin, label: "Address", value: "Kajala, Ward No. 05\nCollege Colony, Kendrapara\nOdisha – 754211" },
+                  { icon: Phone, label: "Phone", value: "06727-233306" },
+                  { icon: Clock, label: "Office Hours", value: "As per school schedule\nContact office for timings" },
+                  { icon: Mail, label: "UDISE", value: "21101002188" },
+                ].map((item) => (
+                  <div key={item.label} className="bg-white rounded-2xl p-5 border border-neutral-100 shadow-soft flex gap-4">
+                    <div className="w-11 h-11 rounded-xl bg-red-50 border border-red-100 flex items-center justify-center shrink-0">
+                      <item.icon className="text-brand" size={18} />
+                    </div>
+                    <div>
+                      <div className="text-xs text-neutral-400 uppercase tracking-wide mb-1">{item.label}</div>
+                      <div className="text-sm font-medium text-neutral-800 whitespace-pre-line">{item.value}</div>
+                    </div>
                   </div>
-                  <div>
-                    <h3 className="font-semibold mb-1">Address</h3>
-                    <p className="text-gray-600 text-sm leading-relaxed">
-                      At Kajala, Ward No. 05
-                      <br />
-                      College Colony, Kendrapara
-                      <br />
-                      Odisha – 754211, India
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex gap-4">
-                  <div className="w-11 h-11 rounded-xl bg-crimson/10 flex items-center justify-center shrink-0">
-                    <Phone className="text-crimson" size={20} />
-                  </div>
-                  <div>
-                    <h3 className="font-semibold mb-1">Phone</h3>
-                    <p className="text-gray-600 text-sm">06727-233306</p>
-                    <p className="text-gray-600 text-sm">070779 08633</p>
-                  </div>
-                </div>
-
-                <div className="flex gap-4">
-                  <div className="w-11 h-11 rounded-xl bg-crimson/10 flex items-center justify-center shrink-0">
-                    <Clock className="text-crimson" size={20} />
-                  </div>
-                  <div>
-                    <h3 className="font-semibold mb-1">Office Hours</h3>
-                    <p className="text-gray-600 text-sm">
-                      Monday – Saturday
-                      <br />
-                      (As per school schedule)
-                    </p>
-                  </div>
-                </div>
+                ))}
               </div>
+            </FadeIn>
 
-              <div className="bg-crimson/5 rounded-2xl border border-crimson/10 p-6">
-                <h3 className="font-semibold mb-2">Official Identifiers</h3>
-                <div className="space-y-2 text-sm">
-                  <div className="flex justify-between">
-                    <span className="text-gray-500">UDISE Code</span>
-                    <span className="font-mono font-medium">21101002188</span>
-                  </div>
-                  <div className="flex justify-between">
-                    <span className="text-gray-500">Affiliation</span>
-                    <span className="font-medium">CHSE Odisha</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Map Placeholder */}
-            <div className="bg-white rounded-2xl border border-gray-100 overflow-hidden min-h-[320px] flex items-center justify-center">
-              <div className="text-center p-8">
-                <MapPin className="mx-auto text-crimson mb-3" size={40} />
-                <h3 className="font-semibold mb-2">Location</h3>
-                <p className="text-gray-500 text-sm mb-4">
-                  Kajala, Kendrapara, Odisha
+            <FadeIn delay={100}>
+              <div className="bg-neutral-950 rounded-3xl p-8 sm:p-10 text-white h-full flex flex-col justify-center">
+                <h2 className="font-display text-2xl sm:text-3xl tracking-tight mb-3">Visit the campus</h2>
+                <p className="text-white/50 text-[15px] leading-relaxed mb-6">
+                  Kajala is in the College Colony area of Kendrapara town. For admission-related visits, bring required documents and SAMS intimation if available.
                 </p>
-                <a
-                  href="https://www.google.com/maps?q=20.5162,86.3931"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-4 py-2 bg-crimson text-white text-sm font-medium rounded-lg hover:bg-crimson-dark transition-colors"
-                >
-                  Open in Google Maps
-                </a>
+                <div className="text-sm text-white/40">
+                  Kendrapara Evening Higher Secondary School
+                  <br />
+                  Government Aided · CHSE Odisha
+                </div>
               </div>
-            </div>
+            </FadeIn>
           </div>
         </div>
       </section>
