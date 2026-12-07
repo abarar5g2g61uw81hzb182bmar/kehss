@@ -10,9 +10,10 @@ const config: Config = {
     extend: {
       colors: {
         brand: {
-          DEFAULT: "#DC2626",
-          dark: "#B91C1C",
-          light: "#EF4444",
+          DEFAULT: "#8B1538",
+          dark: "#6B0F2A",
+          light: "#A51C44",
+          muted: "#F9E8EE",
         },
       },
       fontFamily: {
@@ -20,12 +21,13 @@ const config: Config = {
         display: ["var(--font-display)", "Georgia", "serif"],
       },
       letterSpacing: {
-        tightest: "-0.04em",
+        tightest: "-0.045em",
       },
       boxShadow: {
         soft: "0 4px 24px -4px rgba(0,0,0,0.06)",
         card: "0 8px 30px -8px rgba(0,0,0,0.08)",
         lift: "0 20px 40px -12px rgba(0,0,0,0.12)",
+        brand: "0 12px 32px -8px rgba(139, 21, 56, 0.35)",
       },
     },
   },
